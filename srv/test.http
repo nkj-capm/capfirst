@@ -1,0 +1,117 @@
+
+### Emp service
+GET http://localhost:4004/odata/v4/CatalogService/EmployeeService
+
+### Read all services
+GET http://localhost:4004/odata/v4/CatalogService
+
+### Read Address service
+GET http://localhost:4004/odata/v4/CatalogService/AddressService
+
+### Update data :
+PATCH http://localhost:4004/odata/v4/CatalogService/AddressService/74867AD200E41EDBA5D8B06885664052
+Content-Type: application/json
+
+{
+      "ADDRESS_TYPE": "3",
+      "BUILDING": "3"
+}
+
+### Delete
+DELETE  http://localhost:4004/odata/v4/CatalogService/AddressService/74867AD200E41EDBA5D8B06885668052
+
+### Read top 5 employees
+GET http://localhost:4004/odata/v4/CatalogService/EmployeeService?$top=5&$skip=5
+
+###
+GET http://localhost:4004/odata/v4/CatalogService/PurchaseOrderService?$expand=Items
+
+### Create
+POST http://localhost:4004/odata/v4/CatalogService/EmployeeService
+Content-Type: application/json
+
+{
+      "Currency_code": "USD",
+      "ID": "02BD2137-0890-1EEA-A6C2-BB55C197ATTD",
+      "accountNumber": "111222000",
+      "bankId": "510000115",
+      "bankName": "BankOfAmerica",
+      "email": "Mr.Saket@itelo.info",
+      "gender": "F",
+      "language": "E",
+      "loginName": "MRRAM",
+      "nameFirst": "Mr",
+      "nameInitials": null,
+      "nameLast": "RAM",
+      "nameMiddle": null,
+      "phoneNumber": "+1 124 374 524",
+      "salaryAmount": "400.00"
+}
+
+
+### Create : Action - createEmployee
+POST http://localhost:4004/odata/v4/CatalogService/createEmployee
+Content-Type: application/json
+
+{
+      "Currency_code": "USD",
+      "ID": "02BD2137-0890-1EEA-A6C2-BB55C197ANKJ",
+      "accountNumber": "111222000",
+      "bankId": "510000115",
+      "bankName": "BankOfAmerica",
+      "email": "Mr.Saket@itelo.info",
+      "gender": "F",
+      "language": "E",
+      "loginName": "MRRAM",
+      "nameFirst": "Mr",
+      "nameInitials": null,
+      "nameLast": "RAM",
+      "nameMiddle": null,
+      "phoneNumber": "+1 124 374 524",
+      "salaryAmount": "400.00"
+}
+
+
+### Update
+PATCH http://localhost:4004/odata/v4/CatalogService/EmployeeService/02BD2137-0890-1EEA-A6C2-BB55C197ATTD
+Content-Type: application/json
+
+{
+      "salaryAmount": "1000070"
+}
+
+
+
+
+###
+GET http://localhost:4004/odata/v4/CatalogService/PurchaseOrderService?$expand=Items
+
+### Update data :
+PATCH http://localhost:4004/odata/v4/CatalogService/AddressService/74867AD200E41EDBA5D8B06885664052
+Content-Type: application/json
+
+{
+      "ADDRESS_TYPE": "3",
+      "BUILDING": "3"
+}
+
+
+###
+GET http://localhost:4004/odata/v4/CatalogService/PurchaseOrderService/74867AD200E41EDBA5D8B0C98DC2A052
+
+
+###
+GET http://localhost:4004/odata/v4/CatalogService/PurchaseOrderService
+
+
+###
+POST  http://localhost:4004/odata/v4/CatalogService/PurchaseOrderService/74867AD200E41EDBA5D8B0C98DC2A052/discountOnPrice
+Content-Type: application/json
+
+###
+GET http://localhost:4004/odata/v4/CatalogService/PurchaseOrderService
+
+//74867AD200E41EDBA5D8B0C98DC2A052
+
+###
+GET http://localhost:4004/odata/v4/CatalogService/PurchaseOrderService/74867AD200E41EDBA5D8B0C98DC2A052/smallestOrder()
